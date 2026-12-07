@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wholesale Trends Shopping</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/brand-logo.jpg" alt="Wholesale Trends Shopping logo"><div><b>WHOLESALE TRENDS</b><small>SHOPPING</small></div></div>
+  <div class="head-actions"><button id="langBtn" class="outline">اردو</button><button id="accountBtn" class="outline" data-en="My Account" data-ur="میرا اکاؤنٹ">My Account</button><button id="cartBtn" class="goldbtn">Cart <span id="cartCount">0</span></button></div>
+</header>
+<nav class="nav"><a href="#home" data-en="Home" data-ur="ہوم">Home</a><a href="#products" data-en="Shop All" data-ur="تمام مصنوعات">Shop All</a><a href="#categories" data-en="Categories" data-ur="کیٹگریز">Categories</a><a href="#contact" data-en="Contact" data-ur="رابطہ">Contact</a></nav>
+<main>
+<section id="home" class="hero"><img src="assets/homepage-banner.png" alt="Wholesale Trends Shopping banner"><div class="hero-copy"><span data-en="QUALITY • VALUE • STYLE" data-ur="معیار • بچت • اسٹائل">QUALITY • VALUE • STYLE</span><h1 data-en="Wholesale shopping made easy" data-ur="ہول سیل شاپنگ اب آسان">Wholesale shopping made easy</h1><a href="#products" class="goldbtn" data-en="Explore Products" data-ur="مصنوعات دیکھیں">Explore Products</a></div></section>
+<section id="categories" class="section"><div class="section-head"><div><p class="eyebrow">WHOLESALE TRENDS</p><h2 data-en="Shop by Category" data-ur="کیٹگری کے لحاظ سے خریداری">Shop by Category</h2></div></div><div id="categoryGrid" class="category-grid"></div></section>
+<section id="products" class="section"><div class="section-head"><div><p class="eyebrow">OUR COLLECTION</p><h2 data-en="Featured Products" data-ur="نمایاں مصنوعات">Featured Products</h2></div><input id="search" placeholder="Search products / مصنوعات تلاش کریں"></div><div id="productGrid" class="product-grid"></div></section>
+<section class="delivery"><b data-en="Delivery across Pakistan" data-ur="پورے پاکستان میں ڈیلیوری">Delivery across Pakistan</b><span data-en="Rs. 250 advance delivery payment via Easypaisa • Remaining product amount Cash on Delivery" data-ur="250 روپے ایڈوانس ڈیلیوری ایزی پیسہ کے ذریعے • باقی رقم کیش آن ڈیلیوری">Rs. 250 advance delivery payment via Easypaisa • Remaining product amount Cash on Delivery</span></section>
+<section id="contact" class="section contact"><h2 data-en="Need help ordering?" data-ur="آرڈر میں مدد چاہیے؟">Need help ordering?</h2><p>WhatsApp: 0314 5530331</p><a class="greenbtn" href="https://wa.me/923145530331" target="_blank">Chat on WhatsApp</a></section>
+</main>
+<footer>© <span id="year"></span> Wholesale Trends Shopping</footer>
+<dialog id="cartDialog"><div class="dialog-head"><h2 data-en="Your Cart" data-ur="آپ کی کارٹ">Your Cart</h2><button class="x" data-close="cartDialog">×</button></div><div id="cartItems"></div><div class="cart-total">Total: Rs. <b id="cartTotal">0</b></div><button id="checkoutBtn" class="goldbtn full">Place Website Order</button><p class="hint">Rs. 250 delivery advance via Easypaisa. Remaining product amount is Cash on Delivery.</p></dialog>
+<dialog id="accountDialog"><div class="dialog-head"><h2>Customer Account</h2><button class="x" data-close="accountDialog">×</button></div><p>Customer sign-in and order history will be enabled after connecting the secure database described in SETUP.md.</p><p>For now, you can order through the cart or WhatsApp.</p><a class="greenbtn" href="https://wa.me/923145530331" target="_blank">WhatsApp us</a></dialog>
+<dialog id="orderDialog"><div class="dialog-head"><h2>Checkout / آرڈر</h2><button class="x" data-close="orderDialog">×</button></div><form id="orderForm"><label>Full name / پورا نام<input required name="name"></label><label>Mobile number / موبائل نمبر<input required name="phone" inputmode="tel"></label><label>City / شہر<input required name="city"></label><label>Full address / مکمل پتہ<textarea required name="address"></textarea></label><label>Order notes / اضافی ہدایات<textarea name="notes"></textarea></label><div class="payment-note"><b>Easypaisa advance: Rs. 250</b><br>Account title: Samiyah<br>Account number: 03145530331<br>Remaining product amount: Cash on Delivery</div><label>Payment screenshot (optional)<input type="file" name="proof" accept="image/*"></label><button class="goldbtn full" type="submit">Submit Order</button></form></dialog>
+<script src="app.js"></script>
+</body></html>
